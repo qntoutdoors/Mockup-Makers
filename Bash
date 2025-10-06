@@ -1,8 +1,0 @@
-design_mockup_gpt/
-│
-├─ app.py
-├─ generate_text.py
-├─ utils.py
-├─ requirements.txt
-├─ templates/   # with your product template images
-└─ projects/    # optional, will auto-create locally
